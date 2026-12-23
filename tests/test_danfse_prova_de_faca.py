@@ -41,6 +41,8 @@ def _gerar_tmp(campos) -> int:
 
 class TestProvaDeFacaCasosDeBloco(unittest.TestCase):
     def setUp(self):
+        if not os.path.exists(os.path.join(_FIXTURES, "nfse_padrao_real_amostra.xml")):
+            self.skipTest("amostra real não disponível neste checkout (ver fixtures/)")
         self._especial = danfse.extrair_campos_danfse(_ler("nfse_especial_locacao_imovel.xml"))
         self._padrao = danfse.extrair_campos_danfse(_ler("nfse_padrao_real_amostra.xml"))
 
