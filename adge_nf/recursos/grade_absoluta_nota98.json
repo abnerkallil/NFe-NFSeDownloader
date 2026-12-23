@@ -1,0 +1,30 @@
+{
+  "_proveniencia": "Posições Y absolutas (mm) de cada rótulo de uma NFS-e Especial real (dados anonimizados, chave abaixo), EM ORDEM DE DOCUMENTO (topo->base), medidas por extração vetorial (pdfplumber: page.chars, linhas_de_campo_por_texto) do PDF oficial real do portal nacional. Fonte completa (com malleáveis e todas as palavras): .../05-Projeto-NF-Downloader/Anexos-visuais/grade_oficial_medicoes.json. Guarda só linhas RÍGIDAS (malleavel=false). Lista ORDENADA (não um dict por rótulo) porque vários rótulos se repetem (ex.: \"CNPJ/CPF/NIF\" aparece em Fornecedor E Adquirente, em Y diferentes) — a Prova de Faca casa cada célula registrada com a PRÓXIMA ocorrência do mesmo rótulo nesta lista, andando um ponteiro, nunca pelo primeiro match. Usado só quando a NFS-e gerada é esta mesma nota (por chave de acesso); para qualquer outra nota, esta checagem não se aplica.",
+  "chave_acesso": "4113700221234567800019000000000000982612000016NSD6",
+  "tolerancia_mm": 1.5,
+  "sequencia_rotulo_top_mm": [
+    ["NÚMERODANFS-E", 23.3], ["COMPETÊNCIADANFS-E", 23.3], ["DATAEHORADAEMISSÃODANFS-E", 23.3],
+    ["NÚMERODADPS", 30.3], ["SÉRIEDADPS", 30.3], ["DATAEHORADAEMISSÃODADPS", 30.3],
+    ["EMITENTEDANFS-E", 37.4], ["SITUAÇÃODANFS-E", 37.4], ["FINALIDADE", 37.4],
+    ["CNPJ/CPF/NIF", 44.8], ["INDICADORMUNICIPAL(INSCRIÇÃO)", 44.8], ["TELEFONE", 44.8],
+    ["NOME/NOMEEMPRESARIAL", 51.51], ["MUNICÍPIO/SIGLAUF", 51.51], ["CÓDIGOIBGE/CEP", 51.51],
+    ["ENDEREÇO", 58.21], ["E-MAIL", 58.21],
+    ["SIMPLESNACIONALNADATADECOMPETÊNCIA", 64.91], ["REGIMEDEAPURAÇÃOTRIBUTÁRIAPELOSN", 64.91],
+    ["CNPJ/CPF/NIF", 71.97], ["INDICADORMUNICIPAL(INSCRIÇÃO)", 71.97], ["TELEFONE", 71.97],
+    ["NOME/NOMEEMPRESARIAL", 78.67], ["MUNICÍPIO/SIGLAUF", 78.67], ["CÓDIGOIBGE/CEP", 78.67],
+    ["ENDEREÇO", 85.37], ["E-MAIL", 85.37],
+    ["OPERAÇÃO/FORNECIMENTO", 98.07], ["CÓDIGODETRIBUTAÇÃONACIONAL", 98.07], ["CÓDIGODANBS", 98.07], ["LOCALDAOPERAÇÃO/SIGLAUF/PAÍS", 98.07],
+    ["IMÓVEISOBJETODAOPERAÇÃO", 118.89], ["CÓDIGOIBGE/MUNICÍPIO/SIGLAUF", 118.89], ["DATADEVENCIMENTOORIGINAL", 118.89],
+    ["PERCENTUALDECOPROPRIEDADE", 125.59], ["VALORTOTALDAOPERAÇÃOCOMBEMIMÓVEL", 125.59], ["VALORTOTALDODESCONTOINCONDICIONADO", 125.59], ["VALORTOTALDODESCONTOCONDICIONADO", 125.59],
+    ["CIB(S)/ENDEREÇO(S)", 132.29], ["INSCRIÇÃO(ÕES)IMOBILIÁRIA(S)", 132.29],
+    ["TRIBUTAÇÃOFEDERAL(EXCETOCBS)", 139.35], ["IRRF", 139.35], ["CONTRIBUIÇÃOPREVIDENCIÁRIA-RETIDA", 139.35], ["CONTRIBUIÇÕESSOCIAIS-RETIDAS", 139.35],
+    ["PIS-DÉBITOAPURAÇÃOPRÓPRIA", 146.05], ["COFINS-DÉBITOAPURAÇÃOPRÓPRIA", 146.05], ["DESCRIÇÃOCONTRIB.SOCIAIS-RETIDAS", 146.05],
+    ["TRIBUTAÇÃOIBS/CBS", 152.75], ["CST/CCLASSTRIB", 152.75], ["INDICADORDEOPERAÇÃO/CÓDIGOIBGEINCIDÊNCIA/MUNICÍPIOINCIDÊNCIA/SIGLAUF", 152.75],
+    ["AJUSTESDABASEDECÁLCULO", 159.46], ["BASEDECÁLCULOAPÓSAJUSTES", 159.46], ["RED.ALÍQUOTAIBS/RED.ALÍQUOTACBS", 159.46], ["ALÍQUOTA-IBSUF/IBSMUN", 159.46],
+    ["ALÍQ.EFETIVAMUNICIPAL-IBS", 166.16], ["VALORAPURADOMUNICIPAL-IBS", 166.16], ["ALÍQ.EFETIVAESTADUAL-IBS", 166.16], ["VALORAPURADOESTADUAL-IBS", 166.16],
+    ["VALORTOTALAPURADO-IBS", 172.86], ["ALÍQUOTA-CBS", 172.86], ["ALÍQUOTAEFETIVA-CBS", 172.86], ["VALORTOTALAPURADO-CBS", 172.86],
+    ["VALORTOTALDANFS-E", 179.92], ["VALORDAOPER./FORNECIMENTO", 179.92], ["DESCONTOINCONDICIONADO", 179.92], ["DESCONTOCONDICIONADO", 179.92],
+    ["TOTALDASRETENÇÕESFEDERAIS", 186.62], ["VALORLÍQUIDODANFS-E", 186.62], ["TOTALDOIBS/CBS", 186.62], ["VALORLÍQUIDODANFS-E+IBS/CBS", 186.62],
+    ["DATACIENTIFICAÇÃO:", 281.16], ["IDENTIFICAÇÃOEASSINATURA", 281.16], ["N°NFS-E/CHAVENFS-E", 281.16]
+  ]
+}

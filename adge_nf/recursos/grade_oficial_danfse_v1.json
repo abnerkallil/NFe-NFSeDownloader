@@ -1,0 +1,106 @@
+{
+  "_proveniencia": "Medido por extração vetorial (pdfplumber: page.lines, page.rects, extract_words) de um PDF oficial real do portal nacional da NFS-e (dados anonimizados), em 23/12/2026. Medição completa (posições Y absolutas da nota 98, usadas só para conferir estes números, não como verdade universal) em /mnt/project-files/adge-nf-downloader-v2/danfse-png/grade_oficial_medicoes.json. Aprovado pelo Abner como modelo (v3) em 23/12/2026. Este arquivo NUNCA deve ser editado à mão para fazer um teste passar — só substituído por uma nova medição oficial aprovada (ver plano_prova_de_faca.md, seção 6).",
+  "margem_mm": 3.0,
+  "largura_util_mm": 204.0,
+  "grade_colunas": {
+    "n_colunas": 4,
+    "largura_coluna_mm": 51.0,
+    "x0_mm": 3.0,
+    "tolerancia_mm": 0.5
+  },
+  "altura_linha_rigida_mm": 6.7,
+  "_nota_altura_linha_rigida_mm": "Corrigido de 6,0mm (suposição nunca medida) para 6,7mm — medido por extração vetorial do PDF oficial real (nota 98) em vários blocos (Fornecedor, Tributação IBS/CBS, Valor Total, Imóveis), confirmado na checagem de posição absoluta (23/12/2026).",
+  "respiro_minimo_entre_blocos_mm": 0.3,
+  "_nota_respiro_minimo_entre_blocos_mm": "Corrigido de 1,0mm (suposição nunca medida) para 0,3mm — medido por extração vetorial do PDF oficial real (nota 98) entre vários pares de blocos de dados consecutivos (Fornecedor→Adquirente: 0,36mm; Imóveis→Tributação Federal: 0,36mm), confirmado na checagem de posição absoluta (23/12/2026). Continua sendo um MÍNIMO (nunca 0, nunca overlap), não um valor fixo — exceções com respiro ainda menor (ex.: 0mm entre avisos de ausência) seguem listadas em transicoes_sem_respiro_minimo.",
+  "cor_destaque_rgb_0a1": 0.949,
+  "tolerancia_cor": 0.004,
+  "recuo_lateral_cinza_deliberado_mm": 2.0,
+  "_nota_recuo_lateral_cinza_deliberado_mm": "Abner/coordenador/Gestão/Analista (23/12/2026, v8): no PDF oficial real (nota 98) o fundo cinza do título de bloco é medido SEM recuo lateral — encosta nas duas bordas da coluna 1 (51mm cheios). Abner pediu, por decisão própria (não é remedição do oficial), que o fundo cinza recue 2mm de cada lado (mesmo recuo lateral já usado pelo texto), pra não ficar maior que o conteúdo que destaca. Decisão aprovada pela Gestão e pelo Analista Revisor antes da implementação — exceção documentada aqui, não um erro: a largura esperada do destaque nos blocos de 'destaque_coluna1_blocos' passa a ser largura_coluna_mm - 2*recuo_lateral_cinza_deliberado_mm (= 47mm), conferida por conferir_vetorial.",
+  "rodape_recuo_lateral_mm": 2.0,
+  "_nota_rodape_recuo_lateral_mm": "Abner/coordenador/Gestão/Analista (23/12/2026, v8): a caixa do rodapé (DATA CIENTIFICAÇÃO / IDENTIFICAÇÃO E ASSINATURA / Nº NFS-e-CHAVE NFS-e) tem, no PDF oficial real medido pelo Analista, recuo lateral de 1,44mm em relação à moldura externa. Abner escolheu, por decisão própria (não é remedição do oficial), usar 2mm de recuo (mesmo valor do recuo lateral do cinza acima), por consistência visual com o resto do documento. Decisão aprovada pela Gestão e pelo Analista Revisor antes da implementação — exceção documentada aqui, não um erro. Ainda sem checagem automática de largura/x da caixa do rodapé em conferir_vetorial (tipo 'moldura' não tem checagem de posição hoje) — registrado aqui só como documentação da exceção deliberada, para não ser confundido com uma remedição do oficial no futuro.",
+  "destaque_coluna1_blocos": [
+    "Fornecedor", "Prestador / Fornecedor",
+    "Adquirente", "Tomador / Adquirente",
+    "Destinatário da Operação", "Intermediário da Operação",
+    "Operação / Fornecimento", "Serviço Prestado",
+    "Imóveis Objeto da Operação",
+    "Tributação Federal (Exceto CBS)",
+    "Tributação IBS / CBS",
+    "Valor Total da NFS-e",
+    "_emitente_situacao_finalidade"
+  ],
+  "_nota_emitente_situacao_finalidade_v9": "Abner/coordenador/Gestão/Analista (23/12/2026, v9): o cinza do 'Emitente da NFS-e' (destaque próprio, desenhado fora de `_bloco()`) vazava à esquerda e ficava mais largo que o do Fornecedor logo abaixo — Abner pediu que os dois tenham exatamente os mesmos x0/x1. Movido de volta para `destaque_coluna1_blocos` (saiu de `destaque_excecoes`) para cair na MESMA regra geral (47mm = largura_coluna_mm - 2*recuo_lateral_cinza_deliberado_mm) que o Fornecedor e todo bloco de coluna 1 — isso garante a paridade automaticamente.",
+  "destaque_excecoes": {
+    "_faixa_topo": {
+      "descricao": "Faixa cinza contínua do topo (logo | título | aviso) — as 3 sub-áreas são uma faixa única, mesma cor. Abner/Gestão/Analista (23/12/2026, v9): recuada 2mm de cada lado (mesmo recuo_lateral_cinza_deliberado_mm), antes media a largura toda (204mm) flush nas duas bordas da moldura.",
+      "x_mm": 5.0,
+      "largura_mm": 200.0
+    },
+    "_valor_liquido_ibscbs": {
+      "descricao": "Célula Valor Líquido da NFS-e + IBS/CBS — destaque restrito à coluna 4 (51mm), não à coluna 1. Abner/Gestão/Analista (23/12/2026, v9): recuada 2mm de cada lado, antes media 51mm flush na borda direita da moldura.",
+      "largura_mm": 47.0
+    }
+  },
+  "fontes_e_espacamento": {
+    "_proveniencia": "Medido por extração vetorial (pdfplumber: page.chars, fontname+size, não por pixel) do PDF oficial real (nota 98), 23/12/2026, e comparado diretamente contra o PDF gerado pelo app na mesma sessão.",
+    "titulo_bloco_pt": 7.0,
+    "titulo_bloco_negrito": true,
+    "rotulo_campo_pt": 6.0,
+    "rotulo_campo_negrito": true,
+    "valor_campo_pt": 7.0,
+    "valor_campo_negrito": false,
+    "respiro_rotulo_valor_mm": 2.44,
+    "_nota_respiro": "Medido entre o topo da linha de rótulo (ex.: 'FORNECEDOR'/'CNPJ/CPF/NIF', top_mm=44,71) e o topo da linha de valor (ex.: um CNPJ, top_mm=47,15) no PDF oficial real."
+  },
+  "transicoes_sem_respiro_minimo": ["_aviso_ausencia", "_cabecalho_fim", "_fornecedor_para_adquirente", "_adquirente_para_ausencia", "_federal_para_ibscbs"],
+  "_nota_transicoes_sem_respiro_minimo": "Avisos de ausência consecutivos (tomador/destinatário/intermediário não identificado) — medido por extração vetorial do PDF oficial real (nota 98): respiro de 0mm entre eles (linhas em top_mm=91.76/94.73/97.7, cada uma a ~2.97mm da seguinte, sem folga extra). _cabecalho_fim: a transição do fim do cabeçalho (linha divisória em y=44,3mm) para o início do bloco Fornecedor (y=44,8mm) tem só 0,5mm de respiro, medido no PDF oficial real — menor que o mínimo geral de 1mm entre blocos de dados. _fornecedor_para_adquirente: medido na nota 98 (checagem de posição absoluta, 23/12/2026) em ~0,36mm (fim do bloco Fornecedor em y≈71,61mm, início do bloco Adquirente em y=71,97mm) — 🟡 só uma nota medida, pode não generalizar para toda combinação de campos suprimidos. _adquirente_para_ausencia: mesma medição, fim do bloco Adquirente em y≈92,07mm, início do aviso de ausência do Destinatário em y=92,08mm — respiro ≈0mm. _federal_para_ibscbs: mesma medição, fim do bloco Tributação Federal em y=152,75mm, início do bloco Tributação IBS/CBS também em y=152,75mm — respiro =0mm (os dois blocos colam exatamente, sem o respiro genérico de 0,36mm usado nas demais transições de blocos de dados).",
+  "identificacao_e_rodape_colunas_mm": {
+    "descricao": "Linhas de identificação (Número/Competência/Data Emissão NFS-e e DPS) e o rodapé de assinatura usam col1(51)/col2(51)/col3+4 mesclada(102) — não 3 colunas iguais.",
+    "col1_mm": 51.0,
+    "col2_mm": 51.0,
+    "col3_mais_4_mm": 102.0
+  },
+  "campos_malleaveis": [
+    "Chave de Acesso da NFS-e",
+    "O destinatário é o próprio tomador/adquirente da operação",
+    "Tomador/Adquirente da operação não identificado na NFS-e",
+    "Destinatário da operação não identificado na NFS-e",
+    "Intermediário da operação não identificado na NFS-e",
+    "Descrição da Operação",
+    "Informações Complementares",
+    "Totais Aproximados dos Tributos"
+  ],
+  "regra_malleavel": "Uma linha de campo é maleável (pode crescer em altura e ultrapassar a linha divisória padrão — única exceção às medidas fixas) só quando está sozinha horizontalmente: nenhum outro campo ocupa outra coluna na mesma altura. Toda linha com mais de um campo lado a lado é rígida — o texto pode quebrar em mais linhas dentro da MESMA largura de coluna, mas nunca invade a coluna vizinha. Campos maleáveis NÃO são isentos da regra de largura de coluna, só da altura fixa de linha.",
+  "rotulos_oficiais": {
+    "_descricao": "Texto literal de cada rótulo, confirmado por extração vetorial de texto do PDF oficial real (nota 98, modelo Especial), medido em grade_oficial_medicoes.json (campo linhas_de_campo_por_texto). Conferido pela Prova de Faca (conferir_rotulos): comparação sem espaços/case, pega rótulo renomeado/reescrito por engano, não pega erro de posição (isso é a checagem de célula). 'comuns' e '<modelo>' só incluem rótulos de blocos INCONDICIONAIS (sempre desenhados por gerar_pdf_danfse, qualquer que seja o conteúdo da nota: cabeçalho/identificação, Fornecedor/Prestador com Simples Nacional, Valor Total, rodapé) — rótulos de blocos CONDICIONAIS (só aparecem quando a nota tem aquele dado: Tributação Federal, Tributação IBS/CBS, Tomador/Adquirente, Imóveis) ficam em 'opcionais_nao_verificados', fora da checagem automática por ora (ver plano_prova_de_faca.md, seção 5) — a grafia já foi corrigida no código, só não é verificada automaticamente em toda nota.",
+    "comuns": [
+      "CHAVE DE ACESSO DA NFS-e",
+      "NÚMERO DA NFS-e", "COMPETÊNCIA DA NFS-e", "DATA E HORA DA EMISSÃO DA NFS-e",
+      "NÚMERO DA DPS", "SÉRIE DA DPS", "DATA E HORA DA EMISSÃO DA DPS",
+      "EMITENTE DA NFS-e", "SITUAÇÃO DA NFS-e", "FINALIDADE",
+      "CNPJ/CPF/NIF", "Indicador Municipal (Inscrição)", "Telefone",
+      "Nome/Nome Empresarial", "Município/Sigla UF", "Código IBGE/CEP",
+      "Endereço", "E-mail",
+      "Simples Nacional na Data de Competência", "Regime de Apuração Tributária pelo SN",
+      "Desconto Incondicionado", "Desconto Condicionado", "Total do IBS/CBS",
+      "VALOR LÍQUIDO DA NFS-e", "VALOR LÍQUIDO DA NFS-e + IBS/CBS",
+      "DATA CIENTIFICAÇÃO:", "IDENTIFICAÇÃO E ASSINATURA"
+    ],
+    "_nota_comuns_sem_padrao_medido": "VALOR LÍQUIDO DA NFS-e e VALOR LÍQUIDO DA NFS-e + IBS/CBS estão em 'comuns' porque o código usa o MESMO texto (caixa alta) nos dois modelos — mas só foram confirmados em CAIXA ALTA contra um PDF oficial do modelo Especial (nota 98); não há PDF oficial do Padrão medido para confirmar que ele também usa caixa alta aqui. Extrapolação de baixo risco (mesmo rótulo, não é um texto diferente por modelo), sinalizada, não escondida.",
+    "especial": [
+      "VALOR DA OPER. / FORNECIMENTO", "Total das Retenções Federais"
+    ],
+    "padrao": [],
+    "opcionais_nao_verificados": [
+      "IRRF", "Contribuição Previdenciária - Retida", "Contribuições Sociais - Retidas",
+      "PIS - Débito Apuração Própria", "COFINS - Débito Apuração Própria", "Descrição Contrib. Sociais - Retidas",
+      "CST / cClassTrib",
+      "Indicador de Operação / Código IBGE Incidência / Município Incidência / Sigla UF",
+      "Ajustes da Base de Cálculo", "Base de Cálculo Após Ajustes",
+      "Red. Alíquota IBS / Red. Alíquota CBS", "Alíquota - IBS UF / IBS Mun",
+      "Alíq. Efetiva Municipal - IBS", "Valor Apurado Municipal - IBS",
+      "Alíq. Efetiva Estadual - IBS", "Valor Apurado Estadual - IBS",
+      "Valor Total Apurado - IBS", "Alíquota - CBS", "Alíquota Efetiva - CBS", "Valor Total Apurado - CBS"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+# Pasta onde ficam os arquivos antigos (extensão do Chrome, programa local, cópias): não vai para o GitHub
+_antigo/
+# Etapas de publicação (cópias de cada versão): não vão para o GitHub
+_etapas/
+
+# Segurança: nunca enviar certificados nem dados das empresas
+*.pfx
+*.p12
+empresas.json
+config.json
+
+# Amostra real de terceiro (dados pessoais/assinatura digital embutidos) - só local, nunca no Git
+tests/fixtures/nfse_padrao_real_amostra.xml
+
+__pycache__/
+build/
+dist/
+*.msi

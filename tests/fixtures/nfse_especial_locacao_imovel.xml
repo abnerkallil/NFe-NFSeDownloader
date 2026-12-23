@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fixture SINTÉTICA (nenhum dado pessoal real). Estrutura confirmada contra um XML
+     real de locação de imóvel (pessoa jurídica -> pessoa física, dados anonimizados): dois nós IBSCBS distintos — infNFSe/IBSCBS (valores apurados) e
+     infNFSe/DPS/infDPS/IBSCBS (dados declarados) — e cTribNac gravado SEM pontos. -->
+<NFSe versao="1.02" xmlns="http://www.sped.fazenda.gov.br/nfse">
+  <infNFSe Id="NFS35503089100000000000009000000000000098000000000000">
+    <xLocEmi>São Paulo</xLocEmi>
+    <xLocPrestacao>São Paulo</xLocPrestacao>
+    <nNFSe>98</nNFSe>
+    <xTribNac>Locação de Bens Imóveis</xTribNac>
+    <xNBS>Locação de imóveis residenciais</xNBS>
+    <verAplic>EmissorWeb_1.6.0.0</verAplic>
+    <ambGer>1</ambGer>
+    <tpEmis>1</tpEmis>
+    <procEmi>2</procEmi>
+    <cStat>100</cStat>
+    <dhProc>2026-12-01T10:05:00-03:00</dhProc>
+    <nDFSe>99000001</nDFSe>
+    <emit>
+      <CNPJ>91000000000900</CNPJ>
+      <xNome>EMPRESA EXEMPLO LTDA</xNome>
+      <enderNac>
+        <xLgr>RUA EXEMPLO</xLgr>
+        <nro>123</nro>
+        <xBairro>CENTRO</xBairro>
+        <cMun>3550308</cMun>
+        <UF>SP</UF>
+        <CEP>01000000</CEP>
+      </enderNac>
+      <fone>1140000000</fone>
+      <email>contato@exemplo.com.br</email>
+    </emit>
+    <valores>
+      <vLiq>1250.00</vLiq>
+    </valores>
+    <IBSCBS>
+      <cLocalidadeIncid>3550308</cLocalidadeIncid>
+      <xLocalidadeIncid>São Paulo</xLocalidadeIncid>
+      <valores>
+        <vBC>551.86</vBC>
+        <vCalcAjusteBCLocImoveis>652.52</vCalcAjusteBCLocImoveis>
+        <uf>
+          <pIBSUF>0.10</pIBSUF>
+          <pRedAliqUF>70.00</pRedAliqUF>
+          <pAliqEfetUF>0.03</pAliqEfetUF>
+        </uf>
+        <mun>
+          <pIBSMun>0.00</pIBSMun>
+          <pRedAliqMun>70.00</pRedAliqMun>
+          <pAliqEfetMun>0.00</pAliqEfetMun>
+        </mun>
+        <fed>
+          <pCBS>0.90</pCBS>
+          <pRedAliqCBS>70.00</pRedAliqCBS>
+          <pAliqEfetCBS>0.27</pAliqEfetCBS>
+        </fed>
+      </valores>
+      <totCIBS>
+        <vTotNF>1250.00</vTotNF>
+        <gIBS>
+          <vIBSTot>0.17</vIBSTot>
+          <gIBSUFTot>
+            <vIBSUF>0.17</vIBSUF>
+          </gIBSUFTot>
+          <gIBSMunTot>
+            <vIBSMun>0.00</vIBSMun>
+          </gIBSMunTot>
+        </gIBS>
+        <gCBS>
+          <vCBS>1.49</vCBS>
+        </gCBS>
+      </totCIBS>
+    </IBSCBS>
+    <DPS versao="1.02">
+      <infDPS Id="DPS35503091000000000009000000000000098">
+        <tpAmb>1</tpAmb>
+        <dhEmi>2026-12-01T10:00:00-03:00</dhEmi>
+        <verAplic>EmissorWeb_1.6.0.0</verAplic>
+        <serie>90000</serie>
+        <nDPS>98</nDPS>
+        <dCompet>2026-12-01</dCompet>
+        <tpEmit>1</tpEmit>
+        <finNFSe>0</finNFSe>
+        <cLocEmi>3550308</cLocEmi>
+        <prest>
+          <CNPJ>91000000000900</CNPJ>
+          <IM>000000012345678</IM>
+          <regTrib>
+            <opSimpNac>1</opSimpNac>
+            <regApTribSN>3</regApTribSN>
+          </regTrib>
+        </prest>
+        <toma>
+          <CPF>12345678900</CPF>
+          <xNome>TOMADOR DE TESTE</xNome>
+          <end>
+            <endNac>
+              <cMun>3550308</cMun>
+              <CEP>02000000</CEP>
+            </endNac>
+            <xLgr>RUA DOS TESTES</xLgr>
+            <nro>456</nro>
+            <xBairro>JARDIM TESTE</xBairro>
+          </end>
+          <fone>11988887777</fone>
+        </toma>
+        <indDest>1</indDest>
+        <serv>
+          <locPrest>
+            <cLocPrestacao>3550308</cLocPrestacao>
+          </locPrest>
+          <cServ>
+            <cTribNac>990301</cTribNac>
+            <cNBS>110021000</cNBS>
+            <xDescServ>Locação de bem imóvel residencial - referência 12/2026</xDescServ>
+          </cServ>
+        </serv>
+        <valores>
+          <vServPrest>
+            <vServ>1250.00</vServ>
+          </vServPrest>
+        </valores>
+        <IBSCBS>
+          <cIndOp>020101</cIndOp>
+          <imovel>
+            <cMun>3550308</cMun>
+            <gLocacao>
+              <pCopropriedade>100.00</pCopropriedade>
+              <vTotOper>1250.00</vTotOper>
+            </gLocacao>
+            <gUnidImob>
+              <end>
+                <CEP>02000000</CEP>
+                <xLgr>RUA DOS TESTES</xLgr>
+                <nro>456</nro>
+                <xBairro>JARDIM TESTE</xBairro>
+              </end>
+              <gAjusteBCLocImoveis>
+                <tpAjusteBCLocImoveis>04</tpAjusteBCLocImoveis>
+                <vAjusteBCLocImoveis>652.52</vAjusteBCLocImoveis>
+              </gAjusteBCLocImoveis>
+            </gUnidImob>
+          </imovel>
+          <valores>
+            <trib>
+              <CST>200</CST>
+              <cClassTrib>200027</cClassTrib>
+            </trib>
+          </valores>
+        </IBSCBS>
+      </infDPS>
+    </DPS>
+  </infNFSe>
+</NFSe>
